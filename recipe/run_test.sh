@@ -32,7 +32,7 @@ check_netmods()
 
   check_ofi=yes
   check_ucx=no
-  if [[ "$target_platform" == linux-* && "$target_platform" != linux-ppc64le ]]; then
+  if [[ "$target_platform" == "linux-64" || "$target_platform" == "linux-aarch64" ]]; then
       check_ucx=yes
   fi
 
