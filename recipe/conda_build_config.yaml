@@ -8,7 +8,9 @@ libfabric:
   # build against libfabric 1.19
   # for compatibility with ABI 1.6 (libfabric 1.14)
   # this is forward-compatible with libfabric 2.x
-  - "1.19"
+  - "1.19"  # [not riscv64]
+  # riscv builds only exist from v2.7
+  - "2.7"   # [riscv64]
 
 zip_keys:
   -
